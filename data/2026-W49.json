@@ -1,0 +1,275 @@
+{
+  "week": "2026-W49",
+  "date": "28. November–4. Dezember 2026",
+  "quote": "Wärme auf dem Teller, Kraft für den Alltag.",
+  "meals": [
+    [
+      "Samstag",
+      "Asiatische Ingwer-Hendl-Pfanne",
+      "Fleisch",
+      25,
+      "../recipes/2026-W49-ingwer-hendl-reisnudeln.html",
+      "🍜"
+    ],
+    [
+      "Sonntag",
+      "Zitronen-Kabeljau aus dem Ofen",
+      "Fisch",
+      35,
+      "../recipes/2026-W49-zitronen-kabeljau-kartoffeln.html",
+      "🐟"
+    ],
+    [
+      "Montag",
+      "Orientalische rote Linsensuppe",
+      "Vegan",
+      30,
+      "../recipes/2026-W49-orientalische-linsensuppe.html",
+      "🥣"
+    ],
+    [
+      "Dienstag",
+      "Marokkanischer Kürbis-Kichererbsen-Topf",
+      "Vegan",
+      30,
+      "../recipes/2026-W49-kuerbis-kichererbsen-topf.html",
+      "🎃"
+    ],
+    [
+      "Mittwoch",
+      "Pasta al Tonno",
+      "Fisch",
+      25,
+      "../recipes/2026-W49-pasta-al-tonno-advent.html",
+      "🍝"
+    ],
+    [
+      "Donnerstag",
+      "Japanische Udon-Nudelsuppe",
+      "Vegan",
+      25,
+      "../recipes/2026-W49-udon-ingwer-suppe.html",
+      "🍲"
+    ],
+    [
+      "Freitag",
+      "Gefüllte Ofen-Süßkartoffeln",
+      "Vegan",
+      35,
+      "../recipes/2026-W49-suesskartoffeln-kichererbsen-tahini.html",
+      "🍠"
+    ]
+  ],
+  "ingredients": [
+    [
+      "Gemüse & Obst",
+      "Champignons",
+      250,
+      "g"
+    ],
+    [
+      "Gemüse & Obst",
+      "Hokkaidokürbis",
+      600,
+      "g"
+    ],
+    [
+      "Gemüse & Obst",
+      "Ingwer",
+      70,
+      "g"
+    ],
+    [
+      "Gemüse & Obst",
+      "Karotten",
+      800,
+      "g"
+    ],
+    [
+      "Gemüse & Obst",
+      "Kartoffeln",
+      750,
+      "g"
+    ],
+    [
+      "Gemüse & Obst",
+      "Knoblauch",
+      6,
+      "Zehen"
+    ],
+    [
+      "Gemüse & Obst",
+      "Pak Choi",
+      300,
+      "g"
+    ],
+    [
+      "Gemüse & Obst",
+      "Petersilie",
+      1,
+      "Bund"
+    ],
+    [
+      "Gemüse & Obst",
+      "Süßkartoffeln",
+      900,
+      "g"
+    ],
+    [
+      "Gemüse & Obst",
+      "Zitronen",
+      2,
+      "Stück"
+    ],
+    [
+      "Gemüse & Obst",
+      "Zucchini",
+      300,
+      "g"
+    ],
+    [
+      "Gemüse & Obst",
+      "Zwiebeln",
+      2,
+      "Stück"
+    ],
+    [
+      "Gewürze & Basics",
+      "Kreuzkümmel",
+      1,
+      "TL"
+    ],
+    [
+      "Gewürze & Basics",
+      "Kurkuma",
+      1,
+      "TL"
+    ],
+    [
+      "Gewürze & Basics",
+      "Olivenöl",
+      null,
+      ""
+    ],
+    [
+      "Gewürze & Basics",
+      "Pfeffer",
+      null,
+      ""
+    ],
+    [
+      "Gewürze & Basics",
+      "Salz",
+      null,
+      ""
+    ],
+    [
+      "Gewürze & Basics",
+      "Thymian",
+      1,
+      "TL"
+    ],
+    [
+      "Protein",
+      "Hühnerbrust",
+      450,
+      "g"
+    ],
+    [
+      "Protein",
+      "Kabeljaufilet",
+      450,
+      "g"
+    ],
+    [
+      "Protein",
+      "Naturtofu",
+      300,
+      "g"
+    ],
+    [
+      "Vorrat",
+      "Couscous",
+      210,
+      "g"
+    ],
+    [
+      "Vorrat",
+      "Fladenbrot",
+      300,
+      "g"
+    ],
+    [
+      "Vorrat",
+      "Gehackte Tomaten",
+      800,
+      "g"
+    ],
+    [
+      "Vorrat",
+      "Gemüsebrühe",
+      2300,
+      "ml"
+    ],
+    [
+      "Vorrat",
+      "Kapern",
+      20,
+      "g"
+    ],
+    [
+      "Vorrat",
+      "Kichererbsen (Abtropfgewicht)",
+      960,
+      "g"
+    ],
+    [
+      "Vorrat",
+      "Pasta",
+      300,
+      "g"
+    ],
+    [
+      "Vorrat",
+      "Reisnudeln",
+      240,
+      "g"
+    ],
+    [
+      "Vorrat",
+      "Rote Linsen",
+      240,
+      "g"
+    ],
+    [
+      "Vorrat",
+      "Schwarze Oliven",
+      60,
+      "g"
+    ],
+    [
+      "Vorrat",
+      "Sojasauce",
+      60,
+      "ml"
+    ],
+    [
+      "Vorrat",
+      "Tahini",
+      60,
+      "g"
+    ],
+    [
+      "Vorrat",
+      "Thunfisch (Abtropfgewicht)",
+      240,
+      "g"
+    ],
+    [
+      "Vorrat",
+      "Udon-Nudeln (vorgegart)",
+      600,
+      "g"
+    ]
+  ]
+}
