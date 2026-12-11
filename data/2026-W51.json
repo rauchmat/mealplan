@@ -1,0 +1,295 @@
+{
+  "week": "2026-W51",
+  "date": "13.–16. Dezember 2026",
+  "quote": "Drei Küchen, drei Techniken, kein langweiliges Ofengemüse.",
+  "meals": [
+    [
+      "Sonntag, 13.12.",
+      "Alt-Wiener Saftgulasch aus dem Slowcooker",
+      "Fleisch",
+      40,
+      "../recipes/2026-W51-wiener-saftgulasch-slowcooker.html",
+      "🇦🇹"
+    ],
+    [
+      "Montag, 14.12.",
+      "Panang-Huhn mit Gemüse, Erdnüssen & Jasminreis",
+      "Fleisch",
+      40,
+      "../recipes/2026-W51-panang-huhn.html",
+      "🇹🇭"
+    ],
+    [
+      "Mittwoch, 16.12.",
+      "Kürbis-Süßkartoffel-Gnocchi mit Salbei-Nussbutter & Burrata",
+      "Vegetarisch",
+      75,
+      "../recipes/2026-W51-kuerbis-suesskartoffel-gnocchi.html",
+      "🇮🇹"
+    ]
+  ],
+  "ingredients": [
+    [
+      "Brot",
+      "Kaisersemmeln",
+      6,
+      "Stück"
+    ],
+    [
+      "Fleisch",
+      "Hühneroberkeulen ohne Knochen und Haut",
+      550,
+      "g"
+    ],
+    [
+      "Fleisch",
+      "Rindswadschinken",
+      750,
+      "g"
+    ],
+    [
+      "Gemüse & Obst",
+      "Knoblauch",
+      4,
+      "Zehen"
+    ],
+    [
+      "Gemüse & Obst",
+      "Minze frisch",
+      1,
+      "Bund"
+    ],
+    [
+      "Gemüse & Obst",
+      "Salbei frisch",
+      1,
+      "Bund"
+    ],
+    [
+      "Gemüse & Obst",
+      "Zwiebeln",
+      750,
+      "g"
+    ],
+    [
+      "Kühlregal",
+      "Burrata",
+      250,
+      "g"
+    ],
+    [
+      "Kühlregal",
+      "Butter",
+      80,
+      "g"
+    ],
+    [
+      "Kühlregal",
+      "Eier",
+      1,
+      "Stück"
+    ],
+    [
+      "Kühlregal",
+      "Vegetarischer Hartkäse (Parmesan-Art)",
+      60,
+      "g"
+    ],
+    [
+      "Vorrat",
+      "Kokosmilch vollfett",
+      400,
+      "ml"
+    ],
+    [
+      "Vorrat",
+      "Rindsuppe",
+      200,
+      "ml"
+    ]
+  ],
+  "stock": [
+    [
+      "Gemüse & Obst",
+      "Braune Champignons",
+      250,
+      "g"
+    ],
+    [
+      "Gemüse & Obst",
+      "Frühlingszwiebeln",
+      1,
+      "Stück"
+    ],
+    [
+      "Gemüse & Obst",
+      "Hokkaido (geputzt)",
+      400,
+      "g"
+    ],
+    [
+      "Gemüse & Obst",
+      "Ingwer",
+      10,
+      "g"
+    ],
+    [
+      "Gemüse & Obst",
+      "Karotten",
+      150,
+      "g"
+    ],
+    [
+      "Gemüse & Obst",
+      "Limetten",
+      1,
+      "Stück"
+    ],
+    [
+      "Gemüse & Obst",
+      "Pak Choi",
+      250,
+      "g"
+    ],
+    [
+      "Gemüse & Obst",
+      "Spitzpaprika",
+      150,
+      "g"
+    ],
+    [
+      "Gemüse & Obst",
+      "Süßkartoffeln",
+      350,
+      "g"
+    ],
+    [
+      "Gemüse & Obst",
+      "Zitronen",
+      1,
+      "Stück"
+    ],
+    [
+      "Gemüse & Obst",
+      "Zucchini",
+      1,
+      "Stück"
+    ]
+  ],
+  "pantryCheck": [
+    [
+      "Gewürze",
+      "Apfelessig",
+      1,
+      "EL"
+    ],
+    [
+      "Gewürze",
+      "Butterschmalz",
+      30,
+      "g"
+    ],
+    [
+      "Gewürze",
+      "Fischsauce",
+      1.5,
+      "EL"
+    ],
+    [
+      "Gewürze",
+      "Kümmel gemahlen",
+      1,
+      "TL"
+    ],
+    [
+      "Gewürze",
+      "Majoran",
+      2,
+      "TL"
+    ],
+    [
+      "Gewürze",
+      "Makrut-Limettenblätter",
+      5,
+      "Stück"
+    ],
+    [
+      "Gewürze",
+      "Muskatnuss",
+      null,
+      ""
+    ],
+    [
+      "Gewürze",
+      "Neutrales Öl",
+      null,
+      ""
+    ],
+    [
+      "Gewürze",
+      "Olivenöl",
+      null,
+      ""
+    ],
+    [
+      "Gewürze",
+      "Palmzucker",
+      2,
+      "TL"
+    ],
+    [
+      "Gewürze",
+      "Panang-Currypaste",
+      40,
+      "g"
+    ],
+    [
+      "Gewürze",
+      "Paprikapulver edelsüß",
+      3,
+      "EL"
+    ],
+    [
+      "Gewürze",
+      "Pfeffer",
+      null,
+      ""
+    ],
+    [
+      "Gewürze",
+      "Salz",
+      null,
+      ""
+    ],
+    [
+      "Vorrat",
+      "Erdnüsse ungesalzen",
+      40,
+      "g"
+    ],
+    [
+      "Vorrat",
+      "Haselnüsse",
+      40,
+      "g"
+    ],
+    [
+      "Vorrat",
+      "Jasminreis",
+      240,
+      "g"
+    ],
+    [
+      "Vorrat",
+      "Mehl Type 480 oder 00",
+      220,
+      "g"
+    ],
+    [
+      "Vorrat",
+      "Tomatenmark",
+      20,
+      "g"
+    ]
+  ]
+}
