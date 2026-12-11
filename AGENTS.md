@@ -5,7 +5,7 @@ Diese Anweisungen gelten für ChatGPT-Assistenten, die Wochenpläne im Repositor
 ## Ablauf und Freigabe
 
 1. Lies zuerst `README.md`, `data/settings.json`, `data/weeks.json`, die letzte Wochen-JSON und die vorhandenen HTML-/JS-Vorlagen direkt aus GitHub.
-2. Zeige zunächst fünf Rezeptvorschläge mit Links, Dauer und Kategorie. Besprich Änderungen mit dem Nutzer.
+2. Zeige zunächst die gewünschte Anzahl Rezeptvorschläge mit Links, Dauer und Kategorie. Besprich Änderungen mit dem Nutzer.
 3. Veröffentliche **nur nach ausdrücklicher Freigabe**. Ein Entwurfsauftrag ist keine Freigabe.
 4. Prüfe vor jedem GitHub-Schreibvorgang den aktuellen Dateiinhalt und SHA. Andere Familienmitglieder können parallel arbeiten.
 5. Ändere ausschließlich die gewünschte Woche und deren abhängige Dateien. Erhalte bestehende Wochen und die funktionierende Bring!-Integration.
@@ -13,8 +13,10 @@ Diese Anweisungen gelten für ChatGPT-Assistenten, die Wochenpläne im Repositor
 
 ## Rezeptplanung
 
-- Genau fünf Abendessen, Montag bis Freitag, richtige ISO-Kalenderwoche und Datumsangaben.
-- Mindestens zwei vegetarisch/vegan; internationale Abwechslung, saisonale und alltagstaugliche Gerichte, moderater Einkaufsaufwand.
+- Standard fünf Abendessen, Montag bis Freitag; ausdrücklich gewünschte Tage und Anzahl haben Vorrang. Richtige ISO-Kalenderwoche und Datumsangaben.
+- Standard mindestens zwei vegetarisch/vegan; bei verkürzten Plänen und ausdrücklich freigegebenen Gerichten flexibel. Internationale Abwechslung, saisonale Zutaten und bewusste Vorratsverwertung.
+- **Qualitätsstandard: ambitionierte Hobbyküche.** Beide Familienmitglieder kochen sehr gut und besitzen viele Gewürze. Keine routinemäßigen Anfängerrezepte oder langweiligen Standardkombinationen. Authentische internationale Küchen bevorzugen; Abwandlungen klar kennzeichnen. Raffinierte Saucen, ausgewogene Säure, Umami, Röstaromen, kontrastierende Texturen und passende Garnituren einplanen. Auch längere Zubereitungen, Slowcooker, hausgemachte Teige und mehrstufige Techniken sind willkommen. Rezepte mit präzisen Mengen, Garzeiten, Temperatur, Konsistenzmerkmalen und Abschmeckhinweisen ausarbeiten.
+- Bei bekannten Vorräten Einkaufsliste und Bring!-Import auf fehlende Zutaten beschränken; vorhandene Zutaten und Gewürz-/Vorratscheck separat mit benötigten Mengen ausweisen. Unsichere Bestandsmengen kennzeichnen. Ohne Bestandsinformationen vollständige Einkaufsliste verwenden.
 - Standard drei Portionen je Gericht, auswählbar zwei bis vier. `data/settings.json` ist maßgeblich.
 - Vorherige Wochen auf kürzlich wiederholte Gerichte prüfen.
 - Externe Rezeptlinks müssen zum konkreten Gericht passen. Keine erfundenen URLs.
@@ -28,16 +30,16 @@ Für jede Woche eine Datei `data/YYYY-Www.json` nach `data/2026-W45.json` erstel
 - `week`: z. B. `2026-W45`
 - `date`: lesbarer Datumsbereich
 - `quote`: kurzer Wochenspruch
-- `meals`: fünf Arrays mit `[Tag, Name, Kategorie, Minuten, URL, Emoji, optionales Bildobjekt]`
+- `meals`: je geplantem Gericht ein Array mit `[Tag, Name, Kategorie, Minuten, URL, Emoji, optionales Bildobjekt]`
 - `ingredients`: aggregierte Einkaufsliste als Arrays `[Kategorie, Zutat, Menge, Einheit]`
 
 Externe Rezept-URLs sind absolut (HTTPS). Eigene Rezepte aus `weeks/` relativ als `../recipes/datei.html` verlinken.
 
-**Wichtig:** Die Zutatenliste enthält die Gesamtmengen für **alle fünf Gerichte bei drei Portionen pro Gericht**. Gleiche Zutaten zusammenfassen, Einheiten vereinheitlichen, Mengen anhand der konkreten Rezepte nachvollziehen. Die JS-Anzeige skaliert mit Faktor `servings / 3`. `null` bedeutet Menge nicht angegeben. Aktuell gibt es keine Zutatenlisten pro Einzelrezept; Vollständigkeit daher besonders prüfen.
+**Wichtig:** Die Zutatenliste enthält die aggregierten Einkaufsmengen für alle geplanten Gerichte bei drei Portionen pro Gericht; bekannte Vorräte und separat zu prüfende Gewürze können in `stock` und `pantryCheck` dokumentiert und vom Import ausgenommen werden. Gleiche Zutaten zusammenfassen, Einheiten vereinheitlichen, Mengen anhand der konkreten Rezepte nachvollziehen. Die JS-Anzeige skaliert mit Faktor `servings / 3`. `null` bedeutet Menge nicht angegeben. Aktuell gibt es keine Zutatenlisten pro Einzelrezept; Vollständigkeit daher besonders prüfen.
 
 ## Veröffentlichung einer neuen Woche
 
-1. `data/YYYY-Www.json` mit fünf Gerichten und vollständiger Einkaufsliste erstellen.
+1. `data/YYYY-Www.json` mit den gewünschten Gerichten und vollständiger bzw. vorratsbereinigter Einkaufsliste erstellen.
 2. `weeks/YYYY-Www.html` auf Grundlage von `weeks/2026-W45.html` erstellen; alle KW-Angaben, Titel, Texte, Links, Social-Metadaten und Script-Pfade anpassen.
 3. `data/weeks.json` um einen Eintrag mit `id`, `title`, `date`, `subtitle`, `url` ergänzen. Alte Einträge erhalten. Die Startseite sortiert nach Wochen-ID.
 4. Gegebenenfalls eigene `recipes/*.html` erstellen.
@@ -64,7 +66,7 @@ Die Wochenseite verlinkt mit `id="bring"` auf die Importseite der ausgewählten 
 
 ## Abschlusscheck
 
-- Fünf Gerichte, mindestens zwei vegetarisch/vegan, korrekte Kalenderwoche.
+- Freigegebene Anzahl und Tage, passende vegetarische Auswahl, korrekte Kalenderwoche.
 - Alle Rezeptlinks geprüft; eigene Rezeptseiten vorhanden.
 - Einkaufsliste vollständig und aggregiert; Mengen plausibel.
 - Bring!-Importseiten für 2/3/4 Portionen konsistent, inklusive Widget und Deeplink.
