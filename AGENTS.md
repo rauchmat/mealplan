@@ -77,3 +77,8 @@ Die Wochenseite verlinkt mit `id="bring"` auf die Importseite der ausgewählten 
 ## Bekannte Einschränkungen
 
 Neue Wochen erfordern derzeit mehrere manuelle Dateiänderungen. `js/index.js` zeigt spezielle Statistik-Kacheln nur für KW45. Ein echter Bring!-App-End-to-End-Test ist nicht automatisiert. GitHub-Pages-Deployment und Social-Preview-Caches können verzögert sein.
+
+## Mausis Speiseplan
+
+- Eigene Kategorie `mausi/`; Frühstück, Mittag, Abend und Jause, PRE nach Bedarf. Altersgerechte Rezepte mit geschätzten Rohwarenmengen für 1 oder 2 Kinderportionen, keine verbindliche Essmenge.
+- Jede Einkaufsliste zwingend mit aggregierten Mengen und Einheiten aus den Rezepten; keine mengenlosen Zutatenlisten. Vorkoch- und Urlaubsportionen genau einmal zählen. PRE nach tatsächlichem Verbrauch separat planen. Bring!-JSON-LD und sichtbare Liste müssen identisch sein. Vor Veröffentlichung Rezeptmengen, Anzahl Mahlzeiten und Vorkochplan abgleichen.
