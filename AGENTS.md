@@ -82,3 +82,5 @@ Neue Wochen erfordern derzeit mehrere manuelle Dateiänderungen. `js/index.js` z
 
 - Eigene Kategorie `mausi/`; Frühstück, Mittag, Abend und Jause, PRE nach Bedarf. Altersgerechte Rezepte mit geschätzten Rohwarenmengen für 1 oder 2 Kinderportionen, keine verbindliche Essmenge.
 - Jede Einkaufsliste zwingend mit aggregierten Mengen und Einheiten aus den Rezepten; keine mengenlosen Zutatenlisten. Vorkoch- und Urlaubsportionen genau einmal zählen. PRE nach tatsächlichem Verbrauch separat planen. Bring!-JSON-LD und sichtbare Liste müssen identisch sein. Vor Veröffentlichung Rezeptmengen, Anzahl Mahlzeiten und Vorkochplan abgleichen.
+
+- Für zusammenhängende Mausi-Pläne mit gemeinsamem Vorkochen nur eine vollständige Bring!-Gesamtliste mit summierten Mengen anbieten; keine getrennten Importlisten oder Nullmengen.
