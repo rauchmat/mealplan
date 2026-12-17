@@ -84,3 +84,5 @@ Neue Wochen erfordern derzeit mehrere manuelle Dateiänderungen. `js/index.js` z
 - Jede Einkaufsliste zwingend mit aggregierten Mengen und Einheiten aus den Rezepten; keine mengenlosen Zutatenlisten. Vorkoch- und Urlaubsportionen genau einmal zählen. PRE nach tatsächlichem Verbrauch separat planen. Bring!-JSON-LD und sichtbare Liste müssen identisch sein. Vor Veröffentlichung Rezeptmengen, Anzahl Mahlzeiten und Vorkochplan abgleichen.
 
 - Für zusammenhängende Mausi-Pläne mit gemeinsamem Vorkochen nur eine vollständige Bring!-Gesamtliste mit summierten Mengen anbieten; keine getrennten Importlisten oder Nullmengen.
+
+- Mausi-Rezepte: individuelle Portionsauswahl 1–10; Vorkochmengen vorauswählen und direkt aus dem Vorkochplan verlinken, Tagesplanlinks öffnen eine Portion.
